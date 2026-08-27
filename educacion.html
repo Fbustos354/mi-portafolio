@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"> 
+        <!--☝️sirve para cargar los estilos de Bootstrap en tu página.-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+        <!--☝️sirve para cargar el código JavaScript de Bootstrap en tu página.-->
+        <meta charset="UTF-8"><!--sirve para entender acentos y ñ-->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>portafolio</title><!--titulo de la ventana-->
+    </head>
+
+    <body class="bg-dark text-white container text-center">
+        <!--botones-->
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+
+                <!-- Nombre -->
+                <a class="navbar-brand" href="#">
+                    Federico Bustos
+                </a>
+
+                <!-- Botón ☰ para pantallas chicas -->
+                <button 
+                    class="navbar-toggler" 
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menú -->
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                    <!-- ms-auto = manda los botones hacia la derecha -->
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a href="index.html"
+                            class="btn btn-light">
+                                Inicio
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="sobremi.html"
+                            class="btn btn-light">
+                                Sobre mí
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="habilidades.html"
+                            class="btn btn-light">
+                                Habilidades
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="educacion.html"
+                            class="btn btn-light">
+                                Educación
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="contacto.html"
+                            class="btn btn-light">
+                                Contacto
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    
+        <div>
+                <h1 class="text-center mb-4"> Educacion</h1>
+                <div class="row">
+                    <!--tecnicatura-->
+                    <div class="col-md-6">
+                        <div class="card shadow h-100">
+                            <div class="card-body text-center">
+                                <h5>tecnicatura en programacion</h5>
+                                <p class="card text">
+                                    actualmente cursando "tecnicatura universitaria en programación"
+                                </p>
+                                <span class="badge text-bg-info">En curso</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--secundario-->
+                    <div class="col-md-6">
+                        <div class="card shadow h-100">
+                            <div class="card-body text-center">
+                                <h5>
+                                    IPEM 277 
+                                    <span class="badge text-bg-info">esteban echeveria</span>
+                                </h5>
+                                <p class="card text">
+                                    educacion secundaria
+                                </p>
+                                <span class="badge text-bg-success">finalizado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </div>
+    
+        <!--footer-->
+        <footer class="bg-white text-dark text-center mt-5 py-5">
+            <div class="container">
+                <!--Hace que el contenido tenga un ancho ordenado y no quede pegado a los bordes.-->
+                <h5 class="fw-bold">Federico Bustos</h5>
+                <p>Estudiante de progrmacion</p>
+                <div class="mb-3">
+                    <h5>Mis redes</h5>
+                    <!--Linkelin-->
+                    <a href="https://www.linkedin.com/in/federico-bustos-297336182" 
+                    class="btn btn-outline-primary btn-sm">Linkelin</a>
+
+                    <!--whasapp-->
+                    <a href="https://wa.me/5493472581309?text=Hola%20Federico,%20vi%20tu%20portafolio" 
+                    class="btn btn-outline-success btn-sm">WhatsApp</a>
+
+                    <!--gmail-->
+                    <a href="mailto:federicobustos54@gmail.com"
+                    class="btn btn-outline-danger btn-sm">gmail
+                </a>
+                </div>
+                <h5 class="fw-bold">
+                    ¡Gracias por visitar mi portafolio! 👋
+                </h5>
+                <p>
+                    Gracias por tomarte el tiempo de conocer mi trabajo y mi recorrido
+                    como estudiante de programación.
+                <hr>
+                <!--☝️crea una línea para separar datos del copyright.-->
+                <p class="mb-0">2026 Federico Bustos | Todos los derechos reservados</p>
+            </div>
+        </footer>
+    </body>
+</html>
